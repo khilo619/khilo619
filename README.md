@@ -42,7 +42,7 @@ I build machine-learning systems end to end — computer vision, multimodal mode
 ### Currently
 
 - Competing in MMCultureQA (Egyptian Arabic VQA) with the MIA Robotics AI team
-- Building the sleep module of Numa, my graduation project
+- Building AI modules for Numa, my graduation project
 - Open to AI/ML internships and undergraduate research — remote or Egypt-based
 
 <sub>Most competition and client work lives in private repositories; the public repos here are the ones I can share.</sub>
