@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".55" stop-color="#0f2a2e"/><stop offset="1" stop-color="#134e4a"/></linearGradient></defs>
+<rect width="1200" height="280" rx="18" fill="url(#g)"/>
+<circle cx="1050" cy="40" r="180" fill="#2dd4bf" opacity=".12"/><circle cx="1120" cy="240" r="140" fill="#38bdf8" opacity=".10"/>
+<text x="64" y="108" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#ffffff">Khaled Nabil</text>
+<text x="66" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#99f6e4">Machine Learning · Computer Vision · LLM Systems</text>
+<text x="66" y="196" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#cbd5e1">Alexandria, Egypt — open to AI/ML internships &amp; research</text>
+</svg>
