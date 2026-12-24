@@ -14,7 +14,7 @@
 
 I build machine-learning systems end to end — computer vision, multimodal models, and LLM applications — and I care as much about honest evaluation as about the model. Final-year Computer Science & Data Science student at Alexandria University (CGPA 3.63/4.00, graduating October 2027), AI team member at MIA Robotics, previously AI Intern at EVA Group.
 
-### Selected work
+### Featured Projects
 
 | Project | What it is | Result |
 |---|---|---|
@@ -29,7 +29,8 @@ I build machine-learning systems end to end — computer vision, multimodal mode
 - **Top 20 of 1,500+** — EVAI Hackathon, won a paid AI internship at EVA Group
 - **Top 10** — AIC-4 Aerial Tracking Tournament
 - **2nd place** — Kaggle Fake News Detection competition
-- **ECPC finalist** — 59th of 250 teams; IEEEXtreme top 12.2%
+- **ECPC finalist** — 59th of 250 teams
+- **IEEEXtreme 18.0** — top 12.2% of ~9,100 teams
 - **700+** competitive-programming problems solved
 
 ### Stack
