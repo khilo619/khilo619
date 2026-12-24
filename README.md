@@ -29,7 +29,7 @@ I build machine-learning systems end to end — computer vision, multimodal mode
 - **Top 20 of 1,500+** — EVAI Hackathon, won a paid AI internship at EVA Group
 - **Top 10** — AIC-4 Aerial Tracking Tournament
 - **2nd place** — Kaggle Fake News Detection competition
-- **ECPC finalist** — 59th of 250 teams
+- **ECPC 2024** — 59th of 250 teams
 - **IEEEXtreme 18.0** — top 12.2% of ~9,100 teams
 - **700+** competitive-programming problems solved
 
